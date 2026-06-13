@@ -1,0 +1,4 @@
+window.COMMANDCENTER_ENV = {
+  SUPABASE_URL: "",
+  SUPABASE_ANON_KEY: ""
+};
